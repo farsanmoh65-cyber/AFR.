@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">AFR Quest app icon</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd"/><stop offset=".35" stop-color="#e8c77d"/><stop offset=".7" stop-color="#b98a42"/><stop offset="1" stop-color="#f4dfa5"/></linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20222c"/><stop offset="1" stop-color="#0c0e13"/></linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#night)"/>
+  <path d="M256 42 431 143v202L256 446 81 345V143z" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M256 65 410 154v180l-154 89-154-89V154z" fill="none" stroke="#725d37" stroke-width="2"/>
+  <circle cx="256" cy="244" r="126" fill="none" stroke="#51452f" stroke-width="2"/>
+  <circle cx="256" cy="244" r="101" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M256 98v24m0 244v24M110 244h24m244 0h24" stroke="#d5b56d" stroke-width="4"/>
+  <path d="M256 145 279 221 355 244 279 267 256 343 233 267 157 244 233 221z" fill="url(#gold)"/>
+  <circle cx="256" cy="244" r="19" fill="#12141a" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M256 222v44" stroke="url(#gold)" stroke-width="3"/>
+  <path d="m367 104 9 22 23 9-23 9-9 23-9-23-23-9 23-9z" fill="#fff0bd" filter="url(#glow)"/>
+</svg>
